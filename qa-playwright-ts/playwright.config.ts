@@ -7,12 +7,26 @@ dotenv.config({ path: path.resolve(__dirname, '.env') });
 const isCI = process.env.CI === 'true';
 const headless = process.env.HEADLESS !== 'false';
 
-const baseURL = process.env.BASE_URL ?? 'http://localhost:5173';
-const apiBaseURL = process.env.API_BASE_URL ?? 'http://localhost:5000';
+// HTML report open mode: do not use `isCI` here — IDEs often set CI=true, and dotenv
+// does not override existing env vars, so .env CI=false would be ignored.
+// Opt out: PLAYWRIGHT_HTML_OPEN=never | on-failure | always
+function htmlReportOpen(): 'always' | 'never' | 'on-failure' {
+  const explicit = process.env.PLAYWRIGHT_HTML_OPEN;
+  if (explicit === 'never' || explicit === 'on-failure' || explicit === 'always') {
+    return explicit;
+  }
+  const pipeline =
+    process.env.GITHUB_ACTIONS === 'true' || process.env.TF_BUILD === 'True';
+  return pipeline ? 'never' : 'always';
+}
+
+const baseURL = process.env.BASE_URL;
+const apiBaseURL = process.env.API_BASE_URL;
 
 const userAuthFile = path.join(__dirname, 'playwright', '.auth', 'user.json');
 
 export default defineConfig({
+  globalTeardown: path.join(__dirname, 'global-teardown.ts'),
   testDir: './tests',
   outputDir: 'test-results',
   fullyParallel: true,
@@ -23,7 +37,7 @@ export default defineConfig({
   expect: { timeout: 15_000 },
   reporter: [
     ['list'],
-    ['html', { open: 'never', outputFolder: 'playwright-report' }],
+    ['html', { open: htmlReportOpen(), outputFolder: 'playwright-report' }],
     ['json', { outputFile: 'test-results/results.json' }],
   ],
   use: {

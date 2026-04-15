@@ -1,0 +1,25 @@
+{
+  "name": "spotora-qa-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Spotora end-to-end and API automation (Playwright + TypeScript)",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --project=setup --project=chromium tests/ui",
+    "test:api": "playwright test --project=api",
+    "test:smoke": "playwright test --project=setup --project=chromium --project=api --grep @smoke",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report playwright-report",
+    "test:ui-mode": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox-smoke",
+    "test:webkit": "playwright test --project=webkit-smoke"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.7.2"
+  }
+}

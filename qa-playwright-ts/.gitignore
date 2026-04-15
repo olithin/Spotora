@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Playwright
+playwright-report/
+test-results/
+blob-report/
+playwright/.auth/*.json
+
+# Environment & secrets
+.env
+.env.*.local
+
+# Logs & debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# TypeScript / tooling
+*.tsbuildinfo
+coverage/
+.nyc_output/

@@ -1,0 +1,37 @@
+# --- .NET / backend ---
+**/bin/
+**/obj/
+**/out/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+[Bb]uild/
+*.dll
+*.pdb
+*.cache
+.vs/
+appsettings.*.local.json
+secrets.json
+
+# --- Node / frontend & qa ---
+**/node_modules/
+frontend/dist/
+qa-playwright-ts/playwright-report/
+qa-playwright-ts/test-results/
+qa-playwright-ts/playwright/.auth/*.json
+
+# --- Env & logs ---
+.env
+.env.local
+*.log
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- IDE ---
+.idea/
+.vscode/

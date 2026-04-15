@@ -1,0 +1,8 @@
+using LocalFlow.Api.Interfaces;
+
+namespace LocalFlow.Api.Services;
+
+public class DateTimeProvider : IDateTimeProvider
+{
+    public DateTime UtcNow => DateTime.UtcNow;
+}

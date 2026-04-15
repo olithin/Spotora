@@ -1,0 +1,80 @@
+.business-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.business-page__intro {
+  max-width: 600px;
+}
+
+.business-page__intro h2 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-sm);
+}
+
+.business-page__intro p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+}
+
+.business-page__plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: var(--space-md);
+}
+
+.business-page__plan {
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.business-page__plan--highlight {
+  border: 2px solid var(--color-primary);
+}
+
+.business-page__plan-name {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+}
+
+.business-page__plan-features {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.business-page__plan-features li {
+  color: var(--color-text);
+}
+
+.business-page__stats {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.business-page__stat {
+  padding: var(--space-xl);
+  text-align: center;
+  min-width: 160px;
+}
+
+.business-page__stat-value {
+  display: block;
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+}
+
+.business-page__stat-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}

@@ -1,0 +1,50 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  height: var(--topbar-height);
+  padding: 0 var(--space-xl);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.topbar__menu-btn {
+  display: none;
+  font-size: var(--font-size-xl);
+  color: var(--color-text-secondary);
+  padding: var(--space-xs);
+}
+
+.topbar__left {
+  flex-shrink: 0;
+}
+
+.topbar__center {
+  flex: 1;
+  max-width: 400px;
+}
+
+.topbar__right {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.topbar__city-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    padding: 0 var(--space-md);
+  }
+
+  .topbar__menu-btn {
+    display: block;
+  }
+
+  .topbar__right {
+    display: none;
+  }
+}

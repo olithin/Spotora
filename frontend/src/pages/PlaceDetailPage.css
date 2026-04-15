@@ -1,0 +1,101 @@
+.place-detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.place-detail__hero {
+  padding: var(--space-xl);
+}
+
+.place-detail__hero-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.place-detail__hero-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.place-detail__name {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -0.02em;
+}
+
+.place-detail__address {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-xs);
+}
+
+.place-detail__price {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+}
+
+.place-detail__description {
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+  margin-bottom: var(--space-md);
+}
+
+.place-detail__tags {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.place-detail__section {
+  padding: var(--space-xl);
+}
+
+.place-detail__hours {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.place-detail__hour-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  padding: var(--space-xs) 0;
+  border-bottom: 1px solid rgba(163, 170, 182, 0.12);
+}
+
+.place-detail__day {
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+  min-width: 48px;
+}
+
+.place-detail__promo {
+  margin-bottom: var(--space-md);
+}
+
+.place-detail__promo strong {
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+.place-detail__promo p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-xs);
+}
+
+.place-detail__links {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}

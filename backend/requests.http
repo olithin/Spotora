@@ -1,0 +1,127 @@
+### ============================================================
+### LocalFlow API — Example HTTP Requests
+### ============================================================
+
+@baseUrl = http://localhost:5000/api
+@token = <paste-jwt-here>
+
+### ===== Auth =====
+
+### Register
+POST {{baseUrl}}/auth/register
+Content-Type: application/json
+
+{ "email": "visitor@example.com", "password": "Test123!" }
+
+### Login (admin)
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{ "email": "admin@localflow.dev", "password": "Admin123!" }
+
+### ===== Cities =====
+
+### List all cities
+GET {{baseUrl}}/cities
+
+### City detail
+GET {{baseUrl}}/cities/loutraki
+
+### ===== Places =====
+
+### Places in Loutraki
+GET {{baseUrl}}/places?citySlug=loutraki
+
+### Featured places
+GET {{baseUrl}}/places?citySlug=loutraki&isFeatured=true
+
+### Places by category
+GET {{baseUrl}}/places?citySlug=kavala&categorySlug=food
+
+### ===== Stays =====
+
+### Stays in Loutraki
+GET {{baseUrl}}/stays?citySlug=loutraki
+
+### ===== Local Products =====
+
+### All local products in Loutraki
+GET {{baseUrl}}/local-products?citySlug=loutraki
+
+### Verified only
+GET {{baseUrl}}/local-products?citySlug=loutraki&isVerified=true
+
+### By product category
+GET {{baseUrl}}/local-products?citySlug=loutraki&productCategorySlug=olive-oil
+
+### By seller type
+GET {{baseUrl}}/local-products?citySlug=kavala&sellerType=LocalSeller
+
+### ===== Affiliate Offers =====
+
+### Offers in Loutraki
+GET {{baseUrl}}/affiliate-offers?citySlug=loutraki
+
+### ===== Reviews (requires auth) =====
+
+### Create review (replace placeId with real GUID)
+POST {{baseUrl}}/reviews
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{ "placeId": "PLACE_ID", "rating": 5, "comment": "Amazing!" }
+
+### ===== Favorites (requires auth) =====
+
+### Add favorite
+POST {{baseUrl}}/favorites
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{ "placeId": "PLACE_ID" }
+
+### My favorites
+GET {{baseUrl}}/me/favorites
+Authorization: Bearer {{token}}
+
+### ===== Tracking =====
+
+### Track outbound click
+POST {{baseUrl}}/outbound-clicks
+Content-Type: application/json
+
+{ "cityId": "CITY_ID", "clickType": "AffiliateLink", "targetUrl": "https://example.com/offer" }
+
+### ===== Lead Flow =====
+
+### Submit lead request
+POST {{baseUrl}}/leads
+Content-Type: application/json
+
+{ "localProductListingId": "LISTING_ID", "contactMethod": "WhatsApp", "notes": "Interested in 2 jars" }
+
+### Request contact reveal
+POST {{baseUrl}}/contact-reveals
+Content-Type: application/json
+
+{ "localProductListingId": "LISTING_ID", "revealType": "Phone" }
+
+### Submit reservation request
+POST {{baseUrl}}/reservation-requests
+Content-Type: application/json
+
+{ "localProductListingId": "LISTING_ID", "requestedDate": "2026-07-15", "requestedQuantity": 3 }
+
+### ===== Community =====
+
+### Suggest a listing
+POST {{baseUrl}}/listing-suggestions
+Content-Type: application/json
+
+{ "cityId": "CITY_ID", "sellerName": "Maria's Herbs", "productType": "Dried herbs", "notes": "Found at the Sunday market" }
+
+### Report a listing
+POST {{baseUrl}}/listing-reports
+Content-Type: application/json
+
+{ "localProductListingId": "LISTING_ID", "reason": "Incorrect phone number" }

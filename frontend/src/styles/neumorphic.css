@@ -1,0 +1,184 @@
+/* ── Neumorphic primitives ── */
+
+.neu-flat {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+.neu-raised {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-raised);
+}
+
+.neu-raised-sm {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-raised-sm);
+}
+
+.neu-inset {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-inset);
+}
+
+.neu-inset-deep {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-inset-deep);
+}
+
+/* Interactive raised card — lifts on hover, presses on click */
+.neu-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-raised);
+  transition: box-shadow var(--transition-normal),
+    transform var(--transition-normal);
+}
+
+.neu-card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-1px);
+}
+
+.neu-card:active {
+  box-shadow: var(--shadow-pressed);
+  transform: translateY(0);
+}
+
+/* Raised button */
+.neu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-lg);
+  background: var(--color-surface);
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-raised-sm);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  transition: box-shadow var(--transition-fast),
+    transform var(--transition-fast), background var(--transition-fast);
+  user-select: none;
+}
+
+.neu-btn:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-1px);
+}
+
+.neu-btn:active {
+  box-shadow: var(--shadow-pressed);
+  transform: translateY(0);
+}
+
+.neu-btn--primary {
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+}
+
+.neu-btn--primary:hover {
+  background: #3d8a6b;
+}
+
+.neu-btn--sm {
+  padding: var(--space-xs) var(--space-md);
+  font-size: var(--font-size-xs);
+}
+
+.neu-btn--lg {
+  padding: var(--space-md) var(--space-xl);
+  font-size: var(--font-size-md);
+}
+
+.neu-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: var(--shadow-raised-sm);
+}
+
+/* Inset input */
+.neu-input {
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  background: var(--color-surface);
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-inset);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  transition: box-shadow var(--transition-fast);
+}
+
+.neu-input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.neu-input:focus {
+  box-shadow: var(--shadow-inset-deep);
+}
+
+/* Chip / tag */
+.neu-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-md);
+  background: var(--color-surface);
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-raised-sm);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: box-shadow var(--transition-fast),
+    background var(--transition-fast);
+  user-select: none;
+}
+
+.neu-chip:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.neu-chip--active {
+  box-shadow: var(--shadow-inset);
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+}
+
+/* Panel — large container */
+.neu-panel {
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-raised);
+  padding: var(--space-xl);
+}
+
+/* Nav item */
+.neu-nav-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  transition: box-shadow var(--transition-fast),
+    color var(--transition-fast), background var(--transition-fast);
+}
+
+.neu-nav-item:hover {
+  color: var(--color-text);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.neu-nav-item--active {
+  box-shadow: var(--shadow-inset);
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+}

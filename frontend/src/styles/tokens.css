@@ -1,0 +1,88 @@
+:root {
+  /* ── Base palette ── */
+  --color-bg: #e8ecf1;
+  --color-bg-alt: #dfe4ea;
+  --color-surface: #e8ecf1;
+  --color-surface-raised: #edf1f5;
+
+  /* Accent colors – subtle, refined */
+  --color-primary: #4a9d7c;
+  --color-primary-soft: rgba(74, 157, 124, 0.12);
+  --color-accent-pink: rgba(210, 140, 160, 0.18);
+  --color-accent-mint: rgba(120, 200, 180, 0.14);
+  --color-accent-blue: rgba(130, 170, 220, 0.16);
+
+  /* Text */
+  --color-text: #2e3440;
+  --color-text-secondary: #5a6270;
+  --color-text-muted: #8a92a0;
+  --color-text-inverse: #f0f2f5;
+
+  /* Semantic */
+  --color-success: #4a9d7c;
+  --color-warning: #d4a84b;
+  --color-error: #c9544d;
+  --color-info: #5b8fbe;
+
+  /* Verified / badges */
+  --color-verified: #4a9d7c;
+  --color-unverified: #b0b8c4;
+  --color-community: #8b7ec8;
+
+  /* ── Neumorphic shadows ── */
+  --shadow-raised: 6px 6px 14px rgba(163, 170, 182, 0.45),
+    -6px -6px 14px rgba(255, 255, 255, 0.8);
+  --shadow-raised-sm: 3px 3px 8px rgba(163, 170, 182, 0.35),
+    -3px -3px 8px rgba(255, 255, 255, 0.7);
+  --shadow-inset: inset 3px 3px 8px rgba(163, 170, 182, 0.4),
+    inset -3px -3px 8px rgba(255, 255, 255, 0.7);
+  --shadow-inset-deep: inset 4px 4px 12px rgba(163, 170, 182, 0.5),
+    inset -4px -4px 12px rgba(255, 255, 255, 0.75);
+  --shadow-hover: 8px 8px 18px rgba(163, 170, 182, 0.5),
+    -8px -8px 18px rgba(255, 255, 255, 0.85);
+  --shadow-pressed: inset 2px 2px 6px rgba(163, 170, 182, 0.45),
+    inset -2px -2px 6px rgba(255, 255, 255, 0.65);
+
+  /* ── Radii ── */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* ── Spacing ── */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* ── Typography ── */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.85rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.2rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+  --font-size-3xl: 2.5rem;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.7;
+
+  /* ── Layout ── */
+  --sidebar-width: 260px;
+  --topbar-height: 68px;
+
+  /* ── Transitions ── */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 400ms ease;
+}
